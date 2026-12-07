@@ -97,7 +97,7 @@ I like turning business requirements into the simplest solution that actually mo
 ## 📊 GitHub stats
 
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/1-repos-language.svg" alt="Languages across my repositories" height="180"/>
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Languages across my repositories" height="180"/>
   <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Languages I commit the most" height="180"/>
 </p>
 
